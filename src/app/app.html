@@ -1,0 +1,5 @@
+@if (state.isAuthenticated()) {
+  <app-converter-workspace />
+} @else {
+  <app-pin-lock (unlocked)="state.login()" />
+}

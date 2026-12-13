@@ -1,0 +1,6 @@
+{
+  "name": "Radix Vault",
+  "description": "Offline Binary, Decimal, Octal, and Hexadecimal converter with 4-digit PIN access, multi-tone themes, bilingual Tamil/English interface, and saved history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
